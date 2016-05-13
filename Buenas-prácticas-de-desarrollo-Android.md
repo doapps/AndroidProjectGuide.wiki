@@ -9,7 +9,7 @@ https://github.com/futurice/android-best-practices/tree/master/templates/rx-arch
 
 ## Definir formato de Colors.xml
 
-`
+```xml
 <resources>
 
     <!-- grayscale -->
@@ -26,10 +26,4 @@ https://github.com/futurice/android-best-practices/tree/master/templates/rx-arch
     <color name="red">#FF432F</color>
 
 </resources>
-`
-
-```xml
-<myxml>
-   <someElement />  
-</myxml>
 ```
